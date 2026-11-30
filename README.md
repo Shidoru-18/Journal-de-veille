@@ -4,6 +4,26 @@
 [yahoo](https://www.yahoo.com)
 [mdn](https://www.mdn.com)
 
+
+## 30/11/2026 — Titre court du sujet
+
+- **Source** : [A05:2025 Injection](https://top10.owasp.org/2025/A05_2025-Injection/) — site ou auteur (OWASP Top 10:2025)
+- **Ce que j'ai appris** : Une vulnérabilité d'injection est une faille d'application qui permet à des entrées utilisateur non fiables d'être envoyées à un interpréteur (par exemple un navigateur, une base de données, la ligne de commande) et amène l'interpréteur à exécuter des parties de ces entrées comme des commandes.  
+
+Une application est vulnérable aux attaques lorsque :
+
+Les données fournies par l'utilisateur ne sont ni validées, ni filtrées, ni nettoyées par l'application.
+Les requêtes dynamiques ou les appels non paramétrés sans échappement contextuel sont utilisés directement dans l'interpréteur.
+Les données non nettoyées sont utilisées dans les paramètres de recherche de mappage objet-relationnel (ORM) pour extraire des enregistrements supplémentaires et sensibles.
+Des données potentiellement malveillantes sont utilisées directement ou concaténées. La requête SQL ou la commande contient la structure et les données malveillantes dans des requêtes dynamiques, des commandes ou des procédures stockées.
+
+- **Pourquoi c'est utile pour un développeur web** : car cela permet de savoir les dangers qui peuvent arriver lorsqu'on crée une application mobile.
+- **Ce que je vais faire ou vérifier** : protéger mes donnés
+
+
+
+
+
 ## 20/10/2026 — Journal de veille
 
 - **Source** : [ le comité qui fait évoluer la norme ECMAScript, le nom officiel de JavaScript](https://tc39.es/) — site ou auteur (TC39)
