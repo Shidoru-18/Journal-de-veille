@@ -5,7 +5,7 @@
 [mdn](https://www.mdn.com)
 
 
-## 30/11/2026 — Titre court du sujet
+## 30/11/2026 — Journal de veille
 
 - **Source** : [A05:2025 Injection](https://top10.owasp.org/2025/A05_2025-Injection/) — site ou auteur (OWASP Top 10:2025)
 - **Ce que j'ai appris** : Une vulnérabilité d'injection est une faille d'application qui permet à des entrées utilisateur non fiables d'être envoyées à un interpréteur (par exemple un navigateur, une base de données, la ligne de commande) et amène l'interpréteur à exécuter des parties de ces entrées comme des commandes.  
