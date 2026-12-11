@@ -5,13 +5,26 @@
 [mdn](https://www.mdn.com)
 
 
+## 11/12/2026 — Journal de veille
+
+- **Source** : [titre de la page]([adresse](https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1696/)) — site ou auteur (en anglais si possible)
+- **Ce que j'ai appris** : deux ou trois phrases, avec vos mots.
+- **Pourquoi c'est utile pour un développeur web** : une phrase.
+- **Ce que je vais faire ou vérifier** : une action concrète (réglage, habitude, lecture).
+
+
+
 ## 04/12/2026 — Journal de veille
 
-- **Source** : [HTML5 Security Cheat Sheet]([https://top10.owasp.org/2025/A05_2025-Injection/](https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html)) — site ou auteur (OWASP Cheat Sheet Series)
-- **Ce que j'ai appris** : ne pas y ranger d’informations sensibles ni d’identifiant de session (Do not store session identifiers in local storage) ; une seule faille XSS permet de lire tout son contenu, et aussi d’y écrire : ne pas considérer ce qu’on y relit comme fiable (à rappeler en semaine 10, quand les favoris seront relus depuis le navigateur) ; préférer sessionStorage si la persistance n’est pas nécessaire.
+- **Source** : [Multiples vulnérabilités dans Google Chrome]([https://top10.owasp.org/2025/A05_2025-Injection/](https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html)) — site ou auteur (République française)
+- **Ce que j'ai appris** :Résumé
+De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.
 
-- **Pourquoi c'est utile pour un développeur web** : car cela permet de ranger ses données correctement.
-- **Ce que je vais faire ou vérifier** : protéger mes donnés
+Solutions
+Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs (cf. section Documentation).
+
+- **Pourquoi c'est utile pour un développeur web** : car cela permet de savoir quelles vulnérabilités peuvent être confronté les navigateurs internet  
+- **Ce que je vais faire ou vérifier** : lire régulièrement les sites ou il y a des journal de vulnérabilités pour s'y renseigner.
 
 
 
