@@ -4,6 +4,15 @@
 [yahoo](https://www.yahoo.com)
 [mdn](https://www.mdn.com)
 
+## 18/12/2026 Les versions de Node.js : que veut dire LTS ?
+
+
+**Source** : [Node.js Releases](https://nodejs.org/en/about/previous-releases)site ou auteur (Node.js)
+ Node.js
+**Ce que j'ai appris** : « Major Node.js versions enter Current release status for six months » ; une version LTS « typically guarantees that critical bugs will be fixed for a total of 30 months » ; « Production applications should only use Active LTS or Maintenance LTS releases » (OpenJS Foundation, s. d.-c). Dans le tableau, la v24 (Krypton) est LTS, comme la v22 et la v26 ; la v20 est EOL. Attention : la colonne du tableau s’appelle Last updated ; elle ne donne pas une date de fin de support, ne la faites pas lire comme telle.
+**Ce que je vais faire ou vérifier** : Je vais vérifier régulièrement la version de Node.js que j'utilise et privilégier une version LTS pour mes projets, afin de bénéficier des mises à jour et des correctifs de sécurité.
+
+
 
 ## 11/12/2026 — Journal de veille
 
